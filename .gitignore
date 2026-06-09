@@ -1,0 +1,87 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# 数据库文件
+*.db
+*.sqlite
+*.sqlite3
+
+# 环境变量
+.env
+
+# 日志
+*.log
+logs/
+server_logs_dec.txt
+full_tail_logs.txt
+last_logs.txt
+logs_consolidated.txt
+error_debug.log
+debug_output.txt
+diagnose_output.txt
+monitor_result.txt
+
+# 调试输出文件
+**/*_output.txt
+**/*_out.txt
+**/test_res*.txt
+**/server_error.txt
+**/server_info.txt
+**/server_assets_list.txt
+**/asset_check.txt
+**/full_detail.json
+**/history_debug.json
+**/api_debug_output.txt
+**/debug_res.txt
+**/trigger_results.txt
+**/*_results.txt
+**/predict_api_res*.txt
+**/error_diagnostic.txt
+**/error_logs.txt
+**/nginx_full_config.txt
+**/order_output.json
+**/products_all.json
+**/sim_log*.txt
+**/recycles_dump.txt
+**/users_list.txt
+**/uvicorn_utf8.txt
+**/debug_types.json
+**/openapi_test*.json
+**/build_error.txt
+**/build_log.txt
+**/fix_commands.txt
+**/nginx_config_optimized.conf
+**/nginx_default_downloaded
+
+# 构建产物
+*.zip
+dist/
+
+# Node
+node_modules/
+frontend/node_modules/
+
+# 前端构建
+frontend/dist/
+frontend/.vite/
+frontend/node_modules/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# 临时文件
+tmp/
+temp/
+*.tmp
